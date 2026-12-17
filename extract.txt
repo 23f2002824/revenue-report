@@ -1,0 +1,19 @@
+Reproducible extraction procedure
+=================================
+1. Open the authorized private Daily revenue chart supplied by the assignment.
+   Use your own valid signed assignment link; do not write that link into this repository.
+2. Read the assignment ID displayed above the chart.
+3. Select Week 1 in the dropdown labeled Week.
+4. Click each date button D01 through D06 separately. Wait until the tooltip displays
+   that same date code and its exact revenue digits. Transcribe the value as an
+   integer; do not estimate from the bar height.
+5. Select Week 2 and repeat for D07 through D12.
+6. Create report.json with the assignment ID in "assignment" and the date-to-integer
+   mapping in "values". Check that all 12 distinct date codes are present and that
+   all values are positive whole-dollar integers.
+7. Commit report.json, README.md and extract.txt together. Share the GitHub file URL
+   with the full commit SHA in place of the branch name.
+
+Verification: the visible tooltip digits were read directly from the chart for each
+of the 12 dates. No private sign-in links, tokens or student emails are needed in
+the published files.
